@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogoCoches>
+    <coche id="1">
+        <marca>Toyota</marca>
+        <modelo>Corolla</modelo>
+        <anio>2024</anio>
+        <tipo>Compacto</tipo>
+        <precio moneda="EUR">28000</precio>
+        <especificaciones>
+            <motor>1.8 Hybrid</motor>
+            <combustible>Híbrido</combustible>
+            <potenciaCV>140</potenciaCV>
+            <transmision>Automática</transmision>
+            <consumo>4.5 l/100 km</consumo>
+        </especificaciones>
+    </coche>
+
+    <coche id="2">
+        <marca>Audi</marca>
+        <modelo>R8</modelo>
+        <anio>2023</anio>
+        <tipo>Deportivo</tipo>
+        <precio moneda="EUR">165000</precio>
+        <especificaciones>
+            <motor>5.2 V10</motor>
+            <combustible>Gasolina</combustible>
+            <potenciaCV>620</potenciaCV>
+            <transmision>Automática</transmision>
+            <consumo>13.1 l/100 km</consumo>
+        </especificaciones>
+    </coche>
+
+    <coche id="3">
+        <marca>BMW</marca>
+        <modelo>Serie 3</modelo>
+        <anio>2024</anio>
+        <tipo>Berlina</tipo>
+        <precio moneda="EUR">47000</precio>
+        <especificaciones>
+            <motor>2.0 TwinPower Turbo</motor>
+            <combustible>Gasolina</combustible>
+            <potenciaCV>184</potenciaCV>
+            <transmision>Automática</transmision>
+            <consumo>6.5 l/100 km</consumo>
+        </especificaciones>
+    </coche>
+
+    <coche id="4">
+        <marca>Mercedes-Benz</marca>
+        <modelo>Clase A</modelo>
+        <anio>2024</anio>
+        <tipo>Compacto</tipo>
+        <precio moneda="EUR">39000</precio>
+        <especificaciones>
+            <motor>1.3 Turbo</motor>
+            <combustible>Gasolina</combustible>
+            <potenciaCV>163</potenciaCV>
+            <transmision>Automática</transmision>
+            <consumo>5.9 l/100 km</consumo>
+        </especificaciones>
+    </coche>
+
+    <coche id="5">
+        <marca>Tesla</marca>
+        <modelo>Model 3</modelo>
+        <anio>2024</anio>
+        <tipo>Berlina eléctrica</tipo>
+        <precio moneda="EUR">39990</precio>
+        <especificaciones>
+            <motor>Eléctrico</motor>
+            <combustible>Eléctrico</combustible>
+            <potenciaCV>283</potenciaCV>
+            <transmision>Automática</transmision>
+            <consumo>14.0 kWh/100 km</consumo>
+        </especificaciones>
+    </coche>
+
+    <coche id="6">
+        <marca>Seat</marca>
+        <modelo>León</modelo>
+        <anio>2024</anio>
+        <tipo>Compacto</tipo>
+        <precio moneda="EUR">27000</precio>
+        <especificaciones>
+            <motor>1.5 eTSI</motor>
+            <combustible>Gasolina</combustible>
+            <potenciaCV>150</potenciaCV>
+            <transmision>Manual</transmision>
+            <consumo>5.6 l/100 km</consumo>
+        </especificaciones>
+    </coche>
+
+    <coche id="7">
+        <marca>Ford</marca>
+        <modelo>Mustang</modelo>
+        <anio>2024</anio>
+        <tipo>Deportivo</tipo>
+        <precio moneda="EUR">61000</precio>
+        <especificaciones>
+            <motor>5.0 V8</motor>
+            <combustible>Gasolina</combustible>
+            <potenciaCV>446</potenciaCV>
+            <transmision>Manual</transmision>
+            <consumo>12.1 l/100 km</consumo>
+        </especificaciones>
+    </coche>
+
+    <coche id="8">
+        <marca>Volkswagen</marca>
+        <modelo>Golf</modelo>
+        <anio>2024</anio>
+        <tipo>Compacto</tipo>
+        <precio moneda="EUR">31000</precio>
+        <especificaciones>
+            <motor>1.5 eTSI</motor>
+            <combustible>Gasolina</combustible>
+            <potenciaCV>150</potenciaCV>
+            <transmision>Automática</transmision>
+            <consumo>5.4 l/100 km</consumo>
+        </especificaciones>
+    </coche>
+</catalogoCoches>

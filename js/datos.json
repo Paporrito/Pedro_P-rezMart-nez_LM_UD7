@@ -1,0 +1,150 @@
+{
+    "catalogoCoches": {
+        "coche": [
+            {
+                "@id": "1",
+                "marca": "Toyota",
+                "modelo": "Corolla",
+                "anio": "2024",
+                "tipo": "Compacto",
+                "precio": {
+                    "@moneda": "EUR",
+                    "#text": "28000"
+                },
+                "especificaciones": {
+                    "motor": "1.8 Hybrid",
+                    "combustible": "Híbrido",
+                    "potenciaCV": "140",
+                    "transmision": "Automática",
+                    "consumo": "4.5 l/100 km"
+                }
+            },
+            {
+                "@id": "2",
+                "marca": "Audi",
+                "modelo": "R8",
+                "anio": "2023",
+                "tipo": "Deportivo",
+                "precio": {
+                    "@moneda": "EUR",
+                    "#text": "165000"
+                },
+                "especificaciones": {
+                    "motor": "5.2 V10",
+                    "combustible": "Gasolina",
+                    "potenciaCV": "620",
+                    "transmision": "Automática",
+                    "consumo": "13.1 l/100 km"
+                }
+            },
+            {
+                "@id": "3",
+                "marca": "BMW",
+                "modelo": "Serie 3",
+                "anio": "2024",
+                "tipo": "Berlina",
+                "precio": {
+                    "@moneda": "EUR",
+                    "#text": "47000"
+                },
+                "especificaciones": {
+                    "motor": "2.0 TwinPower Turbo",
+                    "combustible": "Gasolina",
+                    "potenciaCV": "184",
+                    "transmision": "Automática",
+                    "consumo": "6.5 l/100 km"
+                }
+            },
+            {
+                "@id": "4",
+                "marca": "Mercedes-Benz",
+                "modelo": "Clase A",
+                "anio": "2024",
+                "tipo": "Compacto",
+                "precio": {
+                    "@moneda": "EUR",
+                    "#text": "39000"
+                },
+                "especificaciones": {
+                    "motor": "1.3 Turbo",
+                    "combustible": "Gasolina",
+                    "potenciaCV": "163",
+                    "transmision": "Automática",
+                    "consumo": "5.9 l/100 km"
+                }
+            },
+            {
+                "@id": "5",
+                "marca": "Tesla",
+                "modelo": "Model 3",
+                "anio": "2024",
+                "tipo": "Berlina eléctrica",
+                "precio": {
+                    "@moneda": "EUR",
+                    "#text": "39990"
+                },
+                "especificaciones": {
+                    "motor": "Eléctrico",
+                    "combustible": "Eléctrico",
+                    "potenciaCV": "283",
+                    "transmision": "Automática",
+                    "consumo": "14.0 kWh/100 km"
+                }
+            },
+            {
+                "@id": "6",
+                "marca": "Seat",
+                "modelo": "León",
+                "anio": "2024",
+                "tipo": "Compacto",
+                "precio": {
+                    "@moneda": "EUR",
+                    "#text": "27000"
+                },
+                "especificaciones": {
+                    "motor": "1.5 eTSI",
+                    "combustible": "Gasolina",
+                    "potenciaCV": "150",
+                    "transmision": "Manual",
+                    "consumo": "5.6 l/100 km"
+                }
+            },
+            {
+                "@id": "7",
+                "marca": "Ford",
+                "modelo": "Mustang",
+                "anio": "2024",
+                "tipo": "Deportivo",
+                "precio": {
+                    "@moneda": "EUR",
+                    "#text": "61000"
+                },
+                "especificaciones": {
+                    "motor": "5.0 V8",
+                    "combustible": "Gasolina",
+                    "potenciaCV": "446",
+                    "transmision": "Manual",
+                    "consumo": "12.1 l/100 km"
+                }
+            },
+            {
+                "@id": "8",
+                "marca": "Volkswagen",
+                "modelo": "Golf",
+                "anio": "2024",
+                "tipo": "Compacto",
+                "precio": {
+                    "@moneda": "EUR",
+                    "#text": "31000"
+                },
+                "especificaciones": {
+                    "motor": "1.5 eTSI",
+                    "combustible": "Gasolina",
+                    "potenciaCV": "150",
+                    "transmision": "Automática",
+                    "consumo": "5.4 l/100 km"
+                }
+            }
+        ]
+    }
+}
