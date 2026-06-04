@@ -2,7 +2,7 @@ async function cargarCoches() {
     const contenedor = document.getElementById("contenedor-coches");
 
     try {
-        const respuesta = await fetch("datos.json");
+        const respuesta = await fetch("datos-2.json");
 
         if (!respuesta.ok) {
             throw new Error("No se pudo cargar el archivo JSON.");
@@ -34,7 +34,6 @@ async function cargarCoches() {
 
             contenedor.appendChild(tarjeta);
         });
-
     } catch (error) {
         contenedor.innerHTML = `<p class="error">Error: ${error.message}</p>`;
     }

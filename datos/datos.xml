@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <catalogoCoches>
     <coche id="1">
         <marca>Toyota</marca>
@@ -14,7 +14,6 @@
             <consumo>4.5 l/100 km</consumo>
         </especificaciones>
     </coche>
-
     <coche id="2">
         <marca>Audi</marca>
         <modelo>R8</modelo>
@@ -29,7 +28,6 @@
             <consumo>13.1 l/100 km</consumo>
         </especificaciones>
     </coche>
-
     <coche id="3">
         <marca>BMW</marca>
         <modelo>Serie 3</modelo>
@@ -44,7 +42,6 @@
             <consumo>6.5 l/100 km</consumo>
         </especificaciones>
     </coche>
-
     <coche id="4">
         <marca>Mercedes-Benz</marca>
         <modelo>Clase A</modelo>
@@ -59,7 +56,6 @@
             <consumo>5.9 l/100 km</consumo>
         </especificaciones>
     </coche>
-
     <coche id="5">
         <marca>Tesla</marca>
         <modelo>Model 3</modelo>
@@ -74,7 +70,6 @@
             <consumo>14.0 kWh/100 km</consumo>
         </especificaciones>
     </coche>
-
     <coche id="6">
         <marca>Seat</marca>
         <modelo>León</modelo>
@@ -89,7 +84,6 @@
             <consumo>5.6 l/100 km</consumo>
         </especificaciones>
     </coche>
-
     <coche id="7">
         <marca>Ford</marca>
         <modelo>Mustang</modelo>
@@ -104,7 +98,6 @@
             <consumo>12.1 l/100 km</consumo>
         </especificaciones>
     </coche>
-
     <coche id="8">
         <marca>Volkswagen</marca>
         <modelo>Golf</modelo>
